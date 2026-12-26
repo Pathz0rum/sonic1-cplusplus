@@ -1,0 +1,1 @@
+Sonic 1 source code but in C++, poorly made with DeepSeek. Enjoy the slop.
